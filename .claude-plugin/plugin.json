@@ -1,0 +1,5 @@
+{
+  "name": "obsidian-skills",
+  "version": "1.0.0",
+  "description": "Obsidian CLI integration skills for Claude Code - note management, search, daily notes, tasks, and vault control"
+}
